@@ -1,0 +1,55 @@
+/* Import Tailwind layers */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Import Font Awesome icons */
+@import "@fortawesome/fontawesome-free/css/all.min.css";
+
+/* ===== Custom Global Styles ===== */
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Body base style (70% green, 30% blue gradient) */
+body {
+  @apply bg-gradient-to-br from-green-700 via-green-600 to-blue-700 text-white font-sans antialiased;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  @apply font-bold text-blue-300 tracking-wide;
+}
+
+/* Paragraphs */
+p {
+  @apply text-gray-200 leading-relaxed;
+}
+
+/* Navbar hover effect */
+nav a {
+  @apply transition-colors duration-300 hover:text-blue-400;
+}
+
+/* Primary Button */
+.btn-primary {
+  @apply bg-green-500 text-white px-6 py-2 rounded-xl shadow-md hover:bg-green-600 transition-all duration-300;
+}
+
+/* Secondary Button */
+.btn-accent {
+  @apply bg-blue-600 text-white px-6 py-2 rounded-xl shadow-md hover:bg-blue-700 transition-all duration-300;
+}
+
+/* Card Style for Project/Skill boxes */
+.card {
+  @apply bg-green-800 bg-opacity-60 rounded-xl p-5 shadow-lg hover:scale-105 transition-transform duration-300;
+}
+
+/* Footer */
+footer {
+  @apply bg-blue-950 text-gray-300 py-4 text-center;
+}
+
